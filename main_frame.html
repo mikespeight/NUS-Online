@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+
+<head>
+
+  <link href="styles/ui_styles.css" type="text/css" rel="stylesheet"/>
+  <script language="JavaScript1.2" src="scripts/uiscripts.js" type="text/javascript"></script>
+
+
+  <script language="JavaScript">
+    var username = 'public';
+    var mainContentsrc = '/content/default.html';
+    var session = '';
+    var itm_sessionid = '';
+    var itm_active_status = '-1';
+    <!--document.domain = 'nusonline.co.uk';-->
+
+  </script>
+
+  <!--script language="JavaScript1.2" src="/scripts/scroller.js" type="text/javascript"></script-->
+
+
+  <script language="JavaScript">
+
+    var waitPageLoaded = 0;
+    var adminState = 0;
+    var staging_session = '';
+    var isnav = false
+
+    function swap_area(url){
+
+      var area='nusonline';
+
+      re = /local/;
+      if (re.test(url)){area='local';}
+
+      re = /personal/;
+      if (re.test(url)){area='personal';}
+
+      re = /pims/;
+      if (re.test(url)){area='personal';}
+
+      re = /users/;
+      if (re.test(url)){area='personal';}
+
+      re = /searchpage/;
+      if (re.test(url)){area = 'search';}
+
+      if (area == 'search') {
+        layer_src('MainContent','/sitesearch?view=Standard');
+      }
+      if (area == 'local'){
+        if ((itm_active_status == 9) || (itm_active_status == 0)){
+          toggleVisLeft('PersonalPodLeft');
+          toggleVisTop('NationalPodTop');
+          layer_src('MainContent',url);
+        } else {
+          popUpSml('https://web.archive.org/web/20020614141334/http://www.nusonline.co.uk/popups/registration_reminder/');
+        }
+      }
+      if (area == 'nusonline'){
+        toggleVisLeft('PersonalPodLeft');
+        toggleVisTop('LocalPodTop');
+        layer_src('MainContent',url);
+      }
+      if (area == 'personal'){
+        if ((isnav) && (!isnav6up)) {
+          popUpPimsMain(url);
+        } else {
+          toggleVisLeft('NationalPod');
+          toggleVisTop('LocalPodTop');
+          layer_src('MainContent',url);
+        }
+      }
+
+      mainContentsrc = url;
+    }
+
+
+  </script>
+
+
+  <script language="Javascript">
+    var LeftVisible="PersonalPodLeft";
+  </script>
+  <title>nusonline.co.uk</title>
+</head>
+
+<!--132-->
+
+<body class="ui" link="#5B3700" vlink="#5B3700" alink="#5B3700" text="#5B3700" onload="addRotate()">
+
+<div id="MainNavNoLogin"><a href="javascript:layer_src('MainContent','content/default.html')"><img src="images/page_logo_1.gif" border="0" alt=""/></a><br>
+  <br><img src="images/page_logo_2.gif" border="0" alt=""/>
+</div>
+
+<div id="NationalPodTop"><img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/national_topblock.gif" width="369" height="81" border="0" alt=""/>
+  <span id="NationalLogoTop">
+		<a href="javascript:swap_area('content/default.html');">
+			<img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/NatTopAreaLogo.gif" width="79" height="13" border="0" alt=""/>
+		</a>
+	</span>
+
+  <span id="NationalAdviceTop">
+		<a href="javascript:swap_area('/content/advice.php')">
+			<img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/national_toplink_advice.gif" border="0" alt=""/>
+		</a>
+	</span>
+
+
+  <span id="NationalEntTop">
+		<a href="javascript:swap_area('/content/ents.php')">
+			<img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/national_toplink_entertain.gif" border="0" alt=""/>
+		</a>
+	</span>
+
+
+  <span id="NationalInfoTop">
+		<a href="javascript:swap_area('/content/info.php')">
+		<img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/national_toplink_informati.gif" border="0" alt=""/>
+		</a>
+	</span>
+
+  <span id="NationalDealsTop">
+		<a href="javascript:swap_area('/content/deals.php')">
+		<img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/national_toplink_deals.gif" border="0" alt=""/>
+		</a>
+	</span>
+
+  <span id="NationalJobsTop">
+		<a href="javascript:swap_area('/content/jobs.php')">
+		<img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/national_toplink_jobs.gif" border="0" alt=""/>
+		</a>
+	</span>
+</div>
+
+<div id="LocalPodTop"><img src="images/local_block.gif" width="369" height="80" border="0" alt=""/>
+  <span id="LocalLogoTop"><img src="images/local_title_v2.gif" width="182" height="19" border="0" alt=""/></span>
+  <span id="localimage"><img src="images/local_icon.gif" width="36" height="36" border="0" alt=""/></span>
+  <span class="localnews"><a href="javascript:popUpLoc('/popups/locallogin')">local news</a></span>
+  <span class="localwhatson"><a href="javascript:popUpLoc('/popups/locallogin')">what's on</a></span>
+  <span class="localclubs"><a href="javascript:popUpLoc('/popups/locallogin')">clubs and societies and much more...</a></span>
+</div>
+<div id="TopBanner"><a href="javascript:popUpSml('https://web.archive.org/web/20020614141334/http://www.nusonline.co.uk/popups/registration_reminder/');"><img src="images/banner_top.gif" id="adBannerTop" border="0" alt="" width="120" height="60"/></a></div><div id="TopBanner"><a href="javascript:popUpSml('https://web.archive.org/web/20020614141334/http://www.nusonline.co.uk/popups/registration_reminder/');"><img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/banner_mask.gif" border="0" alt=""></a></div>
+<div id="LoginPodLeft"><img src="images/personal_block.gif" width="139" height="204" border="0" alt="">
+  <div id="PersonalLogoLeft"><img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/PerLeftAreaLogo.gif" border="0" alt=""></div>
+
+  <span id="LoginFormBox">
+		<br>
+		<form action="main_frame.php" method="post" id="LoginForm" name="LoginForm" target="content_frame" onkeypress="handleReturn(this, event);">
+
+			<input type="hidden" name="itm_sessionid" value="">
+			<input type="hidden" name="dest" value=""/>
+			<table>
+			<tr><td width="100" height="20" valign="bottom"><img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/login_username.gif" border="0" alt=""></td><tr><tr><td width="100" height="20" valign="top"><input type="text" name="UsernameField" size="13"></td></tr><tr><td width="100" height="20" valign="bottom"><img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/login_password.gif" border="0" alt=""></td></tr><tr><td width="100" height="20" valign="top"><input type="password" name="PasswordField" size="13"></td></tr><tr><td width="100" height="20" valign="top" align="right"><input type="image" src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/GoButton.gif" border="0"></td></tr>
+			</table>
+		</form>
+	</span>
+  <span class="headings" id="RegLinks">
+		<a href="javascript:popUpReg('/registration/quick/default.php')">registration</a><br><br>
+		<a href="javascript:popUpReg('/registration/passreminder/default.php')">password reminder</a>
+	</span>
+</div>
+
+<div id="PersonalPodLeft"><img src="images/personal_block.gif" width="139" height="204" border="0" alt=""/>
+  <div id="PersonalLogoLeft"><img src="images/PerLeftAreaLogo.gif" border="0" alt=""/></div>
+  <div id="ToolsLinkLeft">Your <a class="LeftClass" href="javascript:popUpSml('/popups/registration_reminder');">Personal tools</a><br>including calendar<br>and storage space</div>
+  <span id="LoginLinks">
+		<a href="javascript:toggleVisLeft('LoginPodLeft')" title="Login"><img src="images/btn_login.jpeg" border="0" alt=""/></a><br>
+		<a href="javascript:popUpReg('/registration/quick/default.php')"><img src="images/btn_quick_reg.jpeg" border="0" alt=""/></a><br>
+		<a href="javascript:popUpSml('/popups/registration_reminder');"><img src="images/btn_free_text_messaging.jpeg" border="0" alt=""/></a><br>
+		<a href="javascript:popUpSml('/popups/registration_reminder');"><img src="images/btn_ringtones_logos.jpeg" border="0" alt=""/></a>
+	</span>
+</div><div id="Banner1"><a href="javascript:showBannerAdd('/banners/bannerURL.php?sid=26&amp;pos=2')"><img src="images/banner_485.gif" id="adBanner1" border="0" alt="" width="120" height="60"/></a><script language="Javascript" src="/web/20020614141334js_/http://www2.nusonline.co.uk/banners/bannerJS.php?pos=2&amp;sid=26&amp;interval=16&amp;tagname=adBanner1"></script></div><div id="Banner1TopLeftCorner"><a href="javascript:showBannerAdd('/banners/bannerURL.php?sid=26&amp;pos=2')"><img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/banner_mask.gif" border="0" alt=""></a></div>		<div id="Banner2">
+  <a href="javascript:showBannerAdd('/banners/bannerURL.php?sid=26&amp;pos=3')"><img src="images/banner2.gif" id="adBanner2" border="0" alt="" width="120" height="60"/></a>
+  <script language="Javascript" src="/web/20020614141334js_/http://www2.nusonline.co.uk/banners/bannerJS.php?pos=3&amp;sid=26&amp;interval=16&amp;tagname=adBanner2"></script>
+</div>
+
+<div id="Banner2TopLeftCorner">
+  <a href="javascript:showBannerAdd('/banners/bannerURL.php?sid=26&amp;pos=3')"><img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/banner_mask.gif" border="0" alt=""></a>
+</div>
+
+
+<div class="BottomNavigation">
+	<span id="ContactNUS">
+	<table border="0" cellspacing="0" cellpadding="0">
+		<tr>
+			<td><a href="javascript:popUpPims('https://web.archive.org/web/20020614141334/http://pims.nusonline.co.uk/feedbacksys/contactus/default.asp')"><img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/icon_contactus.gif" border="0" alt=""/></a></td>
+			<td><a href="javascript:popUpPims('https://web.archive.org/web/20020614141334/http://pims.nusonline.co.uk/feedbacksys/contactus/default.asp')">contact us</a></td>
+			<td width="20">&nbsp;</td>
+			<td><a href="javascript:popUpPims('https://web.archive.org/web/20020614141334/http://pims.nusonline.co.uk/feedbacksys/query.asp')"><img align="bottom" src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/icon_help.gif" border="0" alt=""/></a></td>
+			<td><a href="javascript:popUpPims('https://web.archive.org/web/20020614141334/http://pims.nusonline.co.uk/feedbacksys/query.asp')">help</a></td>
+			<td width="20">&nbsp;</td>
+			<td><a href="javascript:popUpMed('/popups/privacypolicy.htm')"><img align="bottom" src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/icon_privacy.gif" border="0" alt=""/></td>
+			<td><a href="javascript:popUpMed('/popups/privacypolicy.htm')">privacy policy</a></td>
+			<td width="20">&nbsp;</td>
+			<td><a href="/web/20020614141334/http://www2.nusonline.co.uk/textonly/default.php" target="_top"><img align="bottom" src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/icon_textonly.gif" border="0" alt=""/></td>
+			<td><a href="/web/20020614141334/http://www2.nusonline.co.uk/textonly/default.php" target="_top">text only</a></td>
+		</tr>
+	</table>
+	</span>
+</div>
+
+
+<div id="ITMLogoLeft">
+  Powered by &nbsp;<a href="https://web.archive.org/web/20020614141334/http://www.itmcoms.com/" target="_new"><img src="/web/20020614141334im_/http://www2.nusonline.co.uk/images/itm_logo.gif" border="0" alt=""/></a>
+</div>
+
+
+<script language="javascript">
+  <!--
+  var TopVisible="LocalPodTop";
+  function Launch(me) {
+    var s = me.options[me.selectedIndex].value;
+    var TopVisible="LoginPodLeft";
+
+    if (me.options[me.selectedIndex].value != '') {
+
+      if (s.indexOf('registration_reminder') > 0) {
+        popUpSml('/popups/registration_reminder');
+      }
+      else {
+        if (s.indexOf('pims/tools') > 0) {
+          if (s.indexOf('webmail') > 0) {
+            popUpWebMail('/pims/tools/webmail/',760,600);
+          }
+          else if (s.indexOf('default') > 0) {
+            layer_src('MainContent',me.options[me.selectedIndex].value);
+          }
+          else if (s.indexOf('site_search') > 0) {
+            //window.open(s,"siteSearch","scrollbars=yes,width=380, height=260, screenX="+(window.screenX)+",screenY="+(window.screenY)+",top="+(window.top)+",left="+(window.left)+"'");
+            window.open(s,"siteSearch","scrollbars=yes,width=380, height=260, screenX="+((screen.width-450)/2)+",screenY="+((screen.height-460)/2)+",top="+((screen.height-460)/2)+",left="+((screen.width-450)/2)+"'");
+          }
+          else {
+            popUpPims(me.options[me.selectedIndex].value);
+          }
+        }
+        else if (s.indexOf('site_search') > 0) {
+          //window.open(s,"siteSearch","scrollbars=yes,width=380, height=260, screenX="+(window.screenX)+",screenY="+(window.screenY)+",top="+(window.top)+",left="+(window.left)+"'");
+          window.open(s,"siteSearch","scrollbars=yes,width=380, height=260, screenX="+((screen.width-450)/2)+",screenY="+((screen.height-460)/2)+",top="+((screen.height-460)/2)+",left="+((screen.width-450)/2)+"'");
+        }
+        else if (s.indexOf('content/') > 0) {
+          swap_area(me.options[me.selectedIndex].value);
+        }
+        else if (s.indexOf('pims/') > 0) {
+          layer_src('MainContent',me.options[me.selectedIndex].value);
+        }
+        else if (s.indexOf('studentofficers') > 0) {
+          layer_src('MainContent',me.options[me.selectedIndex].value);
+        }
+        else {
+          popUpLg(me.options[me.selectedIndex].value);
+        }
+      }
+    }
+  }
+  //--></script>
+
+<div id="sitesearch">
+  <form>
+    <select onchange="Launch(this);" style="width: 170px; font-family: Verdana,Helvetica,Arial; font-size: 11px;" name="quicklinks" size="1">
+      <option>Quick Navigation</option><option>---------------------</option><option value="content/default.html">- Home</option><option value="/content/site_search.php?SESSIONID=&amp;uid=&amp;username=public">- Search</option><option>---------------------</option><option value="/popups/registration_reminder/">- What's Hot</option><option value="javascript:popUpLg('/content/microsite/?microsite=http://www.merseytv.com/nus/hollyoaks')">- Hollyoaks FaxPak</option><option value="javascript:popUpLg('/content/microsite/?microsite=http://www.merseytv.com/nus/brookside')">- Brookie Bytesized</option><option>---------------------</option><option value="/content/advice.php?session=">- Advice</option><option value="/content/ents.php?session=">- Entertainment</option><option value="/content/info.php?session=">- Information</option><option value="/popups/registration_reminder/">- Deals</option><option value="/content/jobs.php?session=">- Jobs</option><option value="content/info.php?subcat=1&amp;itm_sect=/national/nusinfo/studentofficers&amp;session=">- Student Officers</option><option>---------------------</option><option value="/popups/registration_reminder/">Personal Tools</option><option value="/popups/registration_reminder/">- My Information</option><option value="/popups/registration_reminder/">- Ringtones &amp; Logos</option><option value="/popups/registration_reminder/">- FREE Text Messaging</option><option value="/popups/registration_reminder/">- Events Calendar</option>		</select>
+  </form>
+</div>
+
+
+
+<iframe src="content/default.html" id="MainContent" scrolling="no" frameborder="0" width="607" height="319">
+</iframe>
+
+<layer src="content/default.html" name="MainContent" pagex="153" pagey="97" width="607" height="319" z-index="10">
+</layer>
+
+</body>
+<script language="Javascript">
+</script>
+</html>
+<!--
+     FILE ARCHIVED ON 14:13:34 Jun 14, 2002 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 21:30:37 Dec 08, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  capture_cache.get: 0.378
+  captures_list: 0.772
+  exclusion.robots: 0.081
+  exclusion.robots.policy: 0.065
+  esindex: 0.013
+  cdx.remote: 10.553
+  LoadShardBlock: 239.341 (3)
+  PetaboxLoader3.datanode: 195.547 (4)
+  Locations.resolve: 116.073 (2)
+  load_resource: 280.337
+-->

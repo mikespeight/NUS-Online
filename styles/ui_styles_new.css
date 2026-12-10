@@ -1,0 +1,706 @@
+
+A{
+    color:#5B3700;
+}
+A:VISITED{
+    color:#5B3700;
+}
+
+BODY.ui{
+    background:#FF6600;
+    color:#5B3700;
+    font-family:Verdana,Geneva,Arial,Helvetica,sans-serif;
+    font-size:10px;
+    text-align:left;
+}
+INPUT{
+    color:#5B3700;
+    font:10px Verdana,Geneva,Arial,Helvetica,sans-serif;
+}
+TABLE{
+    font-size:10px;
+}
+.headings{
+    padding-left:14px;
+    white-space:nowrap;
+    color:#5B3700;
+    font-family:Verdana,Geneva,Arial,Helvetica,sans-serif;
+    font-size:10px;
+    font-weight:bold;
+}
+.headings A{
+    color:#5B3700;
+}
+#ToggleAdmin{
+    position:absolute;
+    top:420px;
+    left:463px;
+    visibility:visible;
+}
+.TopNavigation{
+    white-space:nowrap;
+    color:#FFFFFF;
+    position:absolute;
+    top:76px;
+    left:463px;
+    visibility:visible;
+}
+.TopNavigation A{
+    color:#FFFFFF;
+    font:bold;
+    text-decoration:none;
+}
+.TopNavigation A:HOVER{
+    color:#FFFFFF;
+    font:bold;
+    text-decoration:none;
+}
+.TopNavigation A:VISITED{
+    color:#FFFFFF;
+    font:bold;
+    text-decoration:none;
+}
+.BottomNavigation{
+    white-space:nowrap;
+    color:#FFFFFF;
+    position:absolute;
+    top:420px;
+    left:183px;
+    visibility:visible;
+}
+.BottomNavigation A{
+    color:#FFFFFF;
+    font:bold;
+    text-decoration:none;
+}
+.BottomNavigation A:HOVER{
+    color:#FFFFFF;
+    font:bold;
+    text-decoration:none;
+}
+.BottomNavigation A:VISITED{
+    color:#FFFFFF;
+    font:bold;
+    text-decoration:none;
+}
+.UniversityName{
+    color:#FFFFFF;
+    background:transparent;
+    font-family:Verdana,Geneva,Arial,Helvetica,sans-serif;
+    font-weight:bold;
+    font-size:10px;
+    position:absolute;
+    top:25px;
+    left:4px;
+    visibility:inherit;
+}
+.UniversityName A{
+    color:#FFFFFF;
+}
+
+.UniversityName A:HOVER{
+    color:#FFFFFF;
+}
+
+.UniversityName A:VISITED{
+    color:#FFFFFF;
+}
+.UniversityNameTop{
+    color:#FFFFFF;
+    background:transparent;
+    font-family:Verdana,Geneva,Arial,Helvetica,sans-serif;
+    font-weight:bold;
+    font-size:10px;
+    position:absolute;
+    top:8px;
+    left:80px;
+    visibility:inherit;
+}
+.UniversityNameTop A{
+    color:#FFFFFF;
+}
+
+.UniversityNameTop A:HOVER{
+    color:#FFFFFF;
+}
+
+.UniversityNameTop A:VISITED{
+    color:#FFFFFF;
+}
+#Banner1{
+    position:absolute;
+    top:309px;
+    visibility:visible;
+    left:19px;
+}
+#Banner1TopLeftCorner{
+    position:absolute;
+    top:309px;
+    visibility:visible;
+    left:19px;
+}
+#Banner1TopRightCorner{
+    position:absolute;
+    top:309px;
+    visibility:visible;
+    left:125px;
+}
+#Banner1BottomRightCorner{
+    position:absolute;
+    top:415px;
+    visibility:visible;
+    left:125px;
+}
+#Banner2{
+    position:absolute;
+    top:373px;
+    visibility:visible;
+    left:19px;
+}
+#Banner2TopLeftCorner{
+    position:absolute;
+    top:373px;
+    visibility:visible;
+    left:19px;
+}
+#Banner2TopRightCorner{
+    position:absolute;
+    top:373px;
+    visibility:visible;
+    left:125px;
+}
+#Banner2BottomRightCorner{
+    position:absolute;
+    top:424px;
+    visibility:visible;
+    left:125px;
+}/*
+#ContactNUS{
+white-space:nowrap;
+position:absolute;
+top:0px;
+left:0px;
+visibility:visible;
+}*/
+#Help{
+    white-space:nowrap;
+    position:absolute;
+    top:0px;
+    left:101px;
+    visibility:visible;
+}
+#LoginGoButton{
+    position:absolute;
+    top:0px;
+    left:101px;
+    visibility:inherit;
+}
+#ITMLogo{
+    position:absolute;
+    top:398px;
+    visibility:visible;
+    left:115px;
+}
+#ITMLogoLeft{
+    position:absolute;
+    top:420px;
+    visibility:visible;
+    left:660px;
+}
+#LocalClubs{
+    position:absolute;
+    top:144px;
+    left:4px;
+    visibility:inherit;
+}
+#LocalClubsTop{
+    position:absolute;
+    top:57px;
+    left:70px;
+    visibility:inherit;
+}
+#LocalImg{
+    position:absolute;
+    top:66px;
+    left:4px;
+    visibility:inherit;
+}
+#LocalImgTop{
+    position:absolute;
+    top:10px;
+    left:230px;
+    visibility:inherit;
+}
+#LocalLogo{
+    position:absolute;
+    top:6px;
+    left:73px;
+    visibility:inherit;
+}
+#LocalLogoTop{
+    position:absolute;
+    top:5px;
+    left:11px;
+    visibility:inherit;
+}
+#LocalNews{
+    position:absolute;
+    top:108px;
+    left:4px;
+    visibility:inherit;
+}
+#LocalNewsTop{
+    position:absolute;
+    top:21px;
+    left:70px;
+    visibility:inherit;
+}
+#LocalPod{
+    font-family:Verdana,Geneva,Arial,Helvetica,sans-serif;
+    position:absolute;
+    top:97px;
+    left:4px;
+    visibility:visible;
+}
+#LocalPodNoLogin{
+    font-family:Verdana,Geneva,Arial,Helvetica,sans-serif;
+    position:absolute;
+    top:97px;
+    left:4px;
+    visibility:visible;
+}
+#LocalPodTop{
+    font-family:Verdana,Geneva,Arial,Helvetica,sans-serif;
+    position:absolute;
+    top:8px;
+    left:153px;
+    visibility:visible;
+}
+#LocalUniversityLogoTop{
+    position:absolute;
+    top:26px;
+    left:18px;
+    visibility:inherit;
+}
+#LocalUniversityNameTop{
+    color:#FFFFFF;
+    background:transparent;
+    font-family:Verdana,Geneva,Arial,Helvetica,sans-serif;
+    font-weight:bold;
+    font-size:10px;
+    position:absolute;
+    top:8px;
+    left:70px;
+    visibility:inherit;
+}
+#LocalWhatsOn{
+    position:absolute;
+    top:126px;
+    left:4px;
+    visibility:inherit;
+}
+#LocalWhatsOnTop{
+    position:absolute;
+    top:39px;
+    left:70px;
+    visibility:inherit;
+}
+#LocalWhatsOnTopNew{
+    position:absolute;
+    top:64px;
+    left:94px;
+    visibility:inherit;
+}
+#LocalNewsTop{
+    position:absolute;
+    top:64px;
+    left:2px;
+    visibility:inherit;
+}
+#LocalClubsTop{
+    position:absolute;
+    top:64px;
+    left:198px;
+    visibility:inherit;
+}
+#LoginPodLeft{
+    position:absolute;
+    top:97px;
+    visibility:hidden;
+    left:4px;
+}
+#LoginFormBox{
+    position:absolute;
+    top:20px;
+    visibility:inherit;
+    left:11px;
+}
+#LoginIconLeft{
+    position:absolute;
+    top:45px;
+    left:10px;
+    visibility:inherit;
+}
+#LogInImgLeft{
+    position:absolute;
+    top:25px;
+    left:10px;
+    visibility:inherit;
+}
+#LoginGoButton{
+    position:absolute;
+    top:60px;
+    left:70px;
+    visibility:inherit;
+}
+#LoginLinks{
+    font:bold 10px Verdana,Geneva,Arial,Helvetica,sans-serif;
+    position:absolute;
+    top:80;
+    visibility:inherit;
+    left:11px;
+}
+#LoginPod{
+    position:absolute;
+    top:8px;
+    visibility:visible;
+    left:153px;
+}
+#LogInText{
+    position:absolute;
+    top:40px;
+    left:45px;
+    visibility:inherit;
+}
+.LoginPasswordLeft{
+    position:absolute;
+    left:0;
+    top:57;
+    visibility:inherit;
+}
+.GoButtonLeft{
+    position:absolute;
+    left:66;
+    top:100;
+    visibility:inherit;
+}
+.LogoTxt{
+    font:10px Verdana,Geneva,Arial,Helvetica,sans-serif;
+    position:absolute;
+    top:403px;
+    visibility:visible;
+    left:46px;
+}
+#MainContent{
+    position:absolute;
+    left:153px;
+    top:97px;
+    visibility:visible;
+    z-index:500;
+}
+#MainNav{
+    position:absolute;
+    top:33px;
+    visibility:visible;
+    left:16px;
+}
+#MainNavNoLogin{
+    position:absolute;
+    top:8px;
+    visibility:visible;
+    left:21px;
+}
+#NationalChannels{
+    position:absolute;
+    top:108px;
+    left:4px;
+    visibility:inherit;
+}
+#NationalAdviceTop{
+    position:absolute;
+    top:64px;
+    left:2px;
+    visibility:inherit;
+}
+#NationalEntTop{
+    position:absolute;
+    top:64px;
+    left:58px;
+    visibility:inherit;
+}
+#NationalDealsTop{
+    position:absolute;
+    top:64px;
+    left:252px;
+    visibility:inherit;
+}
+#NationalJobsTop{
+    position:absolute;
+    top:64px;
+    left:302px;
+    visibility:inherit;
+}
+#NationalInfoTop{
+    position:absolute;
+    top:64px;
+    left:162px;
+    visibility:inherit;
+}
+#NationalLogo{
+    position:absolute;
+    top:6px;
+    left:30px;
+    visibility:inherit;
+}
+#NationalLogoTop{
+    position:absolute;
+    top:5px;
+    left:11px;
+    visibility:inherit;
+    z-index:inherit;
+}
+#NationalNUSInfo{
+    position:absolute;
+    top:90px;
+    left:4px;
+    visibility:inherit;
+}
+#NationalPod{
+    font-family:Verdana,Geneva,Arial,Helvetica,sans-serif;
+    position:absolute;
+    top:97px;
+    left:4px;
+    visibility:hidden;
+}
+#NationalPodTop{
+    font-family:Verdana,Geneva,Arial,Helvetica,sans-serif;
+    position:absolute;
+    top:8px;
+    left:153px;
+    visibility:hidden;
+    z-index:500;
+}
+#NationalShopAndSave{
+    position:absolute;
+    top:126px;
+    left:4px;
+    visibility:inherit;
+}
+#NationalShopAndSaveTop{
+    position:absolute;
+    top:57px;
+    left:130px;
+    visibility:inherit;
+    z-index:inherit;
+}
+#NUSLogo{
+    position:absolute;
+    top:398px;
+    visibility:visible;
+    left:4px;
+}
+#PersonalLinks{
+    width:123px;
+    text-align:right;
+    position:absolute;
+    top:90px;
+    left:7px;
+    visibility:inherit;
+}
+#PersonalLinksTop{
+    position:absolute;
+    top:23px;
+    left:0px;
+    visibility:inherit;
+}
+#PersonalLogo{
+    position:absolute;
+    top:7px;
+    visibility:inherit;
+    left:11px;
+}
+#PersonalLogoLeft{
+    position:absolute;
+    top:6px;
+    left:35px;
+    visibility:inherit;
+}
+#PersonalLogoTop{
+    position:absolute;
+    top:7px;
+    left:14px;
+    visibility:inherit;
+}
+#PersonalPod{
+    font-family:Verdana,Geneva,Arial,Helvetica,sans-serif;
+    position:absolute;
+    top:97px;
+    left:10px;
+    visibility:hidden;
+}
+#PersonalPodTop{
+    font-family:Verdana,Geneva,Arial,Helvetica,sans-serif;
+    position:absolute;
+    top:8px;
+    left:153px;
+    visibility:visible;
+}
+#PersonalUserName{
+    width:123px;
+    font:bold 12px Verdana,Geneva,Arial,Helvetica,sans-serif;
+    text-align:Left;
+    position:absolute;
+    top:26px;
+    left:15px;
+    visibility:inherit;
+}
+#PersonalMyInfo{
+    position:absolute;
+    left:15;
+    top:90;
+}
+#PersonalMyTools{
+    position:absolute;
+    left:15;
+    top:106;
+}
+#personalLogOff{
+    position:absolute;
+    left:15;
+    top:122;
+}
+#PersonalUserNameTop{
+    font:bold 12px Verdana,Geneva,Arial,Helvetica,sans-serif;
+    position:absolute;
+    top:30px;
+    left:14px;
+    visibility:inherit;
+}
+#Privacy{
+    white-space:nowrap;
+    position:absolute;
+    top:0px;
+    left:158px;
+    visibility:visible;
+}
+#RegIconLeft{
+    position:absolute;
+    top:105px;
+    left:10px;
+    visibility:inherit;
+}
+/* start*/
+#RegImgLeft{
+    position:absolute;
+    top:85px;
+    left:10px;
+    visibility:inherit;
+}
+#RegText{
+    position:absolute;
+    top:100px;
+    left:45px;
+    visibility:inherit;
+}
+#RegLinks{
+    position:absolute;
+    top:150px;
+    left:0px;
+    visibility:inherit;
+}
+#TopBanner{
+    position:absolute;
+    top:10px;
+    visibility:visible;
+    left:638px;
+}
+#TopBannerTopLeftCorner{
+    position:absolute;
+    top:10px;
+    visibility:visible;
+    left:638px;
+}
+#TopBannerTopRightCorner{
+    position:absolute;
+    top:10px;
+    visibility:visible;
+    left:744px;
+}
+#TopBannerBottomRightCorner{
+    position:absolute;
+    top:56px;
+    visibility:visible;
+    left:744px;
+}
+#UserNameField{
+    width:100px;
+    height:16px;
+    position:absolute;
+    visibility:inherit;
+}
+#ToolsLinkLeft{
+    font:bold 10px Verdana,Geneva,Arial,Helvetica,sans-serif;
+    color:white;
+    position:absolute;
+    top:25;
+    visibility:inherit;
+    left:10px;
+}
+#PersonalPodLeft{
+    position:absolute;
+    top:97px;
+    visibility:visible;
+    left:4px;
+}
+#LocalYourUnion{
+    position:absolute;
+    top:21px;
+    left:70px;
+    visibility:inherit;
+}
+.LeftClass { color:white };
+.LeftClass:visited {colour:white};
+.LeftClass:active {colour:white};
+.LeftClass:hover {colour:white};
+#PersonalPims{
+    position:absolute;
+    top:30px;
+    left:15px;
+    visibility:inherit;
+}
+#PersonalMail{
+    position:absolute;
+    top:0px;
+    left:48px;
+}
+#PersonalMailLogo{
+    position:absolute;
+    top:10px;
+    left:15px;
+}
+#sitesearch{
+    position:absolute;
+    top:73px;
+    visibility:visible;
+    left:588px;
+}
+/*
+     FILE ARCHIVED ON 18:41:49 Jan 09, 2002 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 16:50:44 Dec 09, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.618
+  exclusion.robots: 0.095
+  exclusion.robots.policy: 0.084
+  esindex: 0.007
+  cdx.remote: 16.114
+  LoadShardBlock: 830.178 (3)
+  Locations.resolve: 613.417 (4)
+  PetaboxLoader3.datanode: 279.341 (4)
+  load_resource: 361.313
+*/

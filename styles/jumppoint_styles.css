@@ -1,0 +1,165 @@
+A{
+    color:black;
+    font-weight:bold;
+}
+A:VISITED{
+    color:black;
+    font-weight:bold;
+}
+
+BODY.JumpPointContent{
+    color:black;
+    font-family:Verdana,Geneva,Arial,Helvetica,sans-serif;
+    font-size:11px;
+    text-align:left;
+    background : #FF6600;
+}
+A
+INPUT{
+    color:#5B3700;
+    font:10px Verdana,Geneva,Arial,Helvetica,sans-serif;
+}
+TABLE{
+    font:10px;
+}
+#MainAreaBg{
+    position:absolute;
+    visibility:visible;
+    top:0px;
+    left:0px;
+}
+#JumpPointHeader{
+    position:absolute;
+    top:6px;
+    visibility:visible;
+    left:11px;
+}
+#JumpPointAdvice{
+    position:absolute;
+    top:30px;
+    visibility:visible;
+    left:16px;
+}
+#JumpPointEntertainment{
+    position:absolute;
+    top:82px;
+    visibility:visible;
+    left:16px;
+}
+#JumpPointInfo{
+    position:absolute;
+    top:134px;
+    visibility:visible;
+    left:16px;
+}
+#JumpPointDeals{
+    position:absolute;
+    top:186px;
+    visibility:visible;
+    left:16px;
+}
+#JumpPointJobs{
+    position:absolute;
+    top:250px;
+    visibility:visible;
+    left:16px;
+}
+#JumpPointBanner1{
+    position:absolute;
+    top:8px;
+    visibility:visible;
+    left:50px;
+}
+#JumpPointBanner1Text{
+    position:absolute;
+    top:55px;
+    visibility:visible;
+    left:105px;
+    width:210px;
+}
+#JumpPointBanner1Img{
+    position:absolute;
+    top:55px;
+    visibility:visible;
+    left:63px;
+}
+#JumpPointBanner2{
+    position:absolute;
+    top:108px;
+    visibility:visible;
+    left:50px;
+}
+#JumpPointBanner2Text{
+    position:absolute;
+    top:155px;
+    visibility:visible;
+    left:105px;
+    width:210px;
+}
+#JumpPointBanner2Img{
+    position:absolute;
+    top:155px;
+    visibility:visible;
+    left:63px;
+}
+#JumpPointBanner3{
+    position:absolute;
+    top:208px;
+    visibility:visible;
+    left:50px;
+}
+#JumpPointBanner3 A:Visited{
+    color:white;
+}
+#JumpPointBanner3 A{
+    color:white;
+}
+#JumpPointBanner4{
+    position:absolute;
+    top:208px;
+    visibility:visible;
+    left:50px;
+}
+.ContentRight{
+    position:absolute;
+    top:0px;
+    visibility:visible;
+    left:252px;
+    width:400px;
+}
+#fresherslink{
+    font-size:10px;
+    position:absolute;
+    top:230px;
+    visibility:visible;
+    left:53px;
+    z-index: 10;
+}
+#registerfresherslink{
+    font-size:10px;
+    position:absolute;
+    top:279px;
+    visibility:visible;
+    left:61px;
+    z-index: 10;
+}
+/*
+     FILE ARCHIVED ON 07:46:49 Jan 10, 2002 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 16:52:07 Dec 09, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.716
+  exclusion.robots: 0.086
+  exclusion.robots.policy: 0.073
+  esindex: 0.008
+  cdx.remote: 31.272
+  LoadShardBlock: 627.228 (3)
+  PetaboxLoader3.datanode: 495.806 (4)
+  load_resource: 173.001
+  Locations.resolve: 104.584
+*/
