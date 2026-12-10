@@ -1,0 +1,13 @@
+# WebStorm project files
+.idea/
+*.iml
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
