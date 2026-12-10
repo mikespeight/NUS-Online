@@ -1,12 +1,4 @@
-var _____WB$wombat$assign$function_____=function(name){return (globalThis._wb_wombat && globalThis._wb_wombat.local_init && globalThis._wb_wombat.local_init(name))||globalThis[name];};if(!globalThis.__WB_pmw){globalThis.__WB_pmw=function(obj){this.__WB_source=obj;return this;}}{
-	let window = _____WB$wombat$assign$function_____("window");
-	let self = _____WB$wombat$assign$function_____("self");
-	let document = _____WB$wombat$assign$function_____("document");
-	let location = _____WB$wombat$assign$function_____("location");
-	let top = _____WB$wombat$assign$function_____("top");
-	let parent = _____WB$wombat$assign$function_____("parent");
-	let frames = _____WB$wombat$assign$function_____("frames");
-	let opener = _____WB$wombat$assign$function_____("opener");
+
 	function changeto(highlightcolor){
 		source=event.srcElement
 		if (source.tagName=="TR"||source.tagName=="TABLE")
@@ -542,7 +534,7 @@ var _____WB$wombat$assign$function_____=function(name){return (globalThis._wb_wo
 			popUpSml('/popups/registration_reminder/default.php');
 		}
 	}
-}
+
 
 /*
      FILE ARCHIVED ON 00:02:05 Aug 07, 2002 AND RETRIEVED FROM THE
@@ -551,16 +543,4 @@ var _____WB$wombat$assign$function_____=function(name){return (globalThis._wb_wo
 
      ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
      SECTION 108(a)(3)).
-*/
-/*
-playback timings (ms):
-  captures_list: 0.468
-  exclusion.robots: 0.048
-  exclusion.robots.policy: 0.038
-  esindex: 0.007
-  cdx.remote: 20.659
-  LoadShardBlock: 1607.001 (3)
-  PetaboxLoader3.datanode: 207.375 (4)
-  PetaboxLoader3.resolve: 257.319 (2)
-  load_resource: 262.0
 */
