@@ -245,7 +245,7 @@
           //window.open(s,"siteSearch","scrollbars=yes,width=380, height=260, screenX="+(window.screenX)+",screenY="+(window.screenY)+",top="+(window.top)+",left="+(window.left)+"'");
           window.open(s,"siteSearch","scrollbars=yes,width=380, height=260, screenX="+((screen.width-450)/2)+",screenY="+((screen.height-460)/2)+",top="+((screen.height-460)/2)+",left="+((screen.width-450)/2)+"'");
         }
-        else if (s.indexOf('content/') > 0) {
+        else if (s.indexOf('content/') >= 0) {
           swap_area(me.options[me.selectedIndex].value);
         }
         else if (s.indexOf('pims/') > 0) {

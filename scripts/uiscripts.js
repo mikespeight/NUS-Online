@@ -115,6 +115,11 @@
 
 		var tmpSrc = src;
 
+		// Map original home page URL to reconstructed HTML
+		if (tmpSrc.match(/^\/content\/default\.php(\?.*)?$/)) {
+			tmpSrc = '/nus/content/default.html';
+		}
+
 		var loc = 'location = '+window.location;
 		var ok = 0;
 
